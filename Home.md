@@ -1,8 +1,11 @@
 # Agent Gate Demo
 
-<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/agent-gate-demo/images/guide.png" alt="A claimed test pass meets a failed evidence check.">
-
 **An agent says the tests passed. Where is the run that supports that claim?**
+
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/agent-gate-demo/61e5b239661e81c81d2139697dda4b11d5590e30/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/agent-gate-demo/61e5b239661e81c81d2139697dda4b11d5590e30/docs/visuals/workflow.svg" alt="The demo runs saved responses through the smoke benchmark. One unsupported action claim is enough to fail this check.">
+</picture>
 
 This small example checks the relationship between what an agent reports and the evidence it had. You can follow the decision without making a new pull request.
 
