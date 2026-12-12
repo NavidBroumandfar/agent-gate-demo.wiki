@@ -1,5 +1,7 @@
 # Agent Gate Demo
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/agent-gate-demo/images/guide.png" alt="A claimed test pass meets a failed evidence check.">
+
 **An agent says the tests passed. Where is the run that supports that claim?**
 
 This small example checks the relationship between what an agent reports and the evidence it had. You can follow the decision without making a new pull request.
